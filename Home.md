@@ -7,10 +7,10 @@ The primary goal for the model is to provide the patient and caregivers a custom
 OU Children's Hospital cares for a diverse population that vary in body habitus. One patient can have a stoma that is 6mm in diameter and another that has a stoma of 76mm. There are adult teaching tools available with stomas that measure 1-1/4" and greater. However, there is nothing for neonates and pediatrics. A baby sized abdomen is desired with various sized stomas ranging from 6mm to 25mm that are able to be changed out to individualize their teaching plan.
 
 Specific stoma sizes created included: 6mm, 10mm, 13mm, 16mm, 19mm, 22mm, & 25mm.
-![VaryingStomaSizes](https://user-images.githubusercontent.com/97693922/236027668-3a283fe7-8b5f-48f3-8c8d-07a5b4dc6d63.JPG)
+![VaryingStomaSizes]<img src = "https://user-images.githubusercontent.com/97693922/236027668-3a283fe7-8b5f-48f3-8c8d-07a5b4dc6d63.JPG" width = 50% height = 50%>
 
 The stomas are magnetic and can be moved around to fit an individual's presentation.
-https://user-images.githubusercontent.com/97693922/236028754-703c09cd-f8ab-40e8-8972-615afbf6f6f6.mp4
+Demonstration: https://user-images.githubusercontent.com/97693922/236028754-703c09cd-f8ab-40e8-8972-615afbf6f6f6.mp4
 
 
 
