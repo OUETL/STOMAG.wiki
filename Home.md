@@ -12,7 +12,14 @@ Specific stoma sizes created included: 6mm, 10mm, 13mm, 16mm, 19mm, 22mm, & 25mm
 </p>
 
 The stomas are magnetic and can be moved around to fit an individual's presentation.
-Demonstration: https://user-images.githubusercontent.com/97693922/236028754-703c09cd-f8ab-40e8-8972-615afbf6f6f6.mp4
+Demonstration:
+
+https://user-images.githubusercontent.com/97693922/236028754-703c09cd-f8ab-40e8-8972-615afbf6f6f6.mp4
+
+
+
+
+
 
 
 
